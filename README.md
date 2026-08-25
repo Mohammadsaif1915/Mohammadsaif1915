@@ -205,7 +205,7 @@ I believe the best way to learn is by **building real projects**, solving proble
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="mailto:YOUR_EMAIL@example.com">
+<a href="mailto:mdsaifrakhangi1520@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
