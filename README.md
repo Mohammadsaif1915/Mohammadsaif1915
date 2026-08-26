@@ -1,4 +1,3 @@
-Absolutely. Here is the **updated, visual-first README** — no YAML “About Me,” no fake achievements/data, and much more like a polished developer portfolio.
 
 <div align="center">
 
