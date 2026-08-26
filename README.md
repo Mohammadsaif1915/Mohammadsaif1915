@@ -45,7 +45,7 @@
 
 ---
 
-# 👋 HEY, I'M SAIF
+# 👋 HEY, I'M MD SAIF
 
 <table>
 <tr>
@@ -930,5 +930,3 @@ Always exploring something new.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:8B5CF6,100:FF4D6D&height=160&section=footer" width="100%"/>
 
 </div>
-
-**Important:** the `24 repositories / 347 commits / 89-day streak / 847 contributions` numbers are intentionally placeholder/random data. If you want a professional profile that recruiters won't question, replace those with your actual GitHub numbers later.
