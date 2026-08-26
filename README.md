@@ -1,8 +1,3 @@
-Absolutely — here is the **full updated README from top to bottom**, with the new analytics/activity sections included.
-
-I also removed the unreliable `github-readme-stats`, streak, trophy, and activity-graph image URLs that were producing the broken-image icons in your screenshot. The new version uses **Shields + Skill Icons + animated typing + GitHub-native content**, so it should render much more reliably.
-
-The analytics numbers below are **placeholder/random numbers**, as requested. You can change them later.
 
 <div align="center">
 
